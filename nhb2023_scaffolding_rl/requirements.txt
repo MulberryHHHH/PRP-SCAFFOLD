@@ -1,0 +1,8 @@
+numpy
+scipy
+networkx
+matplotlib
+tqdm
+gymnasium
+pandas
+# torch is recommended (A2C implementation). Install separately if this file fails.
